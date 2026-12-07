@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-07T06:45:31.981064Z",
+  "_captured_run_id": "r_90fef832ea4149619006102cb65941c1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.OPIS has 16 observations and 3 variables.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC LOGISTIC data=WORK.OPIS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

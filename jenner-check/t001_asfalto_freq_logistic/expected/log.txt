@@ -1,0 +1,67 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data opis;
+5          input interesse giudizio frequenza;
+6          cards;
+23         ;
+24         run;
+NOTE: DATA WORK.OPIS
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: The data set WORK.OPIS has 16 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+25
+26         proc freq data=opis order=data;
+27         weight frequenza;
+28         tables interesse*giudizio/ chisq expected nocol;
+29         /*tables S*A/chisq;*/
+30         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+31
+32         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+33         proc logistic data=opis plots(only)=oddsratio(range=clip) descending;
+34         class interesse (ref=first) giudizio(ref='1')/param=ref;
+35         freq frequenza;
+36         model giudizio (order=data)= interesse /link=glogit;
+37         /*output out=predict_gel predprobs=(i) resdev=dev reschi=chi;*/
+38         oddsratio interesse;
+39         effectplot/polybar;
+40         run;
+NOTE: PROC LOGISTIC data=WORK.OPIS
+
+NOTE: ODS plot written: ./ods_output/logistic_orplot.svg
+NOTE: ODS plot written: ./ods_output/logistic_interactionplot.svg
+NOTE: PROC LOGISTIC ODS Graphics generated.
+41         ods graphics off;
+NOTE: ODS Graphics is OFF.
+42
+43
+44         proc logistic data=opis plots(only)=oddsratio(range=clip) descending;
+45         class interesse (ref=first) giudizio(ref='1')/param=ref;
+46         freq frequenza;
+47         model giudizio (order=data)= interesse/link=clogit;
+48         oddsratio interesse;
+49         effectplot/polybar;
+50         run;
+NOTE: PROC LOGISTIC data=WORK.OPIS
+
+51         ods graphics off;
+NOTE: ODS Graphics is OFF.
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62

@@ -1,0 +1,286 @@
+                                                   The Jenner System                06:45 Monday, December 7, 2026     1
+
+                                                   The FREQ Procedure
+
+                                             Table of interesse by giudizio
+
+                                 interesse     giudizio
+
+                                 Frequency|
+                                 Expected |
+                                 Percent  |
+                                 Row Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                        1 |     32 |     20 |     46 |     14 |    112
+                                          | 2.2144 | 6.9892 | 43.907 | 58.889 |
+                                          |   0.99 |   0.62 |   1.42 |   0.43 |   3.46
+                                          |  28.57 |  17.86 |  41.07 |  12.50 |
+                                 ---------+--------+--------+--------+--------+
+                                        2 |     11 |     47 |    125 |     31 |    214
+                                          | 4.2311 | 13.354 | 83.894 | 112.52 |
+                                          |   0.34 |   1.45 |   3.86 |   0.96 |   6.61
+                                          |   5.14 |  21.96 |  58.41 |  14.49 |
+                                 ---------+--------+--------+--------+--------+
+                                        3 |      9 |     97 |    695 |    288 |   1089
+                                          | 21.531 | 67.957 | 426.92 | 572.59 |
+                                          |   0.28 |   3.00 |  21.47 |   8.90 |  33.64
+                                          |   0.83 |   8.91 |  63.82 |  26.45 |
+                                 ---------+--------+--------+--------+--------+
+                                        4 |     12 |     38 |    403 |   1369 |   1822
+                                          | 36.023 |  113.7 | 714.28 |    958 |
+                                          |   0.37 |   1.17 |  12.45 |  42.29 |  56.29
+                                          |   0.66 |   2.09 |  22.12 |  75.14 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          64      202     1269     1702     3237
+                                              1.98     6.24    39.20    52.58   100.00
+
+                                     Statistics for Table of interesse by giudizio
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9   1341.8713    <.0001
+                                 Likelihood Ratio Chi-Square    9   1077.4240    <.0001
+                                 Mantel-Haenszel Chi-Square     1    874.4216    <.0001
+                                 Phi Coefficient                       0.6438
+                                 Contingency Coefficient               0.5413
+                                 Cramer's V                            0.3717
+
+                                                   Sample Size = 3237
+
+                                                   The Jenner System                06:45 Monday, December 7, 2026     2
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   WORK.OPIS        
+                                      Response Variable          giudizio         
+                                      Number of Response Levels  4                
+                                      Frequency Variable         frequenza        
+                                      Model                      generalized logit
+                                      Optimization Technique     Newton-Raphson   
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+                                         Sum of Frequencies Read          3237
+                                         Sum of Frequencies Used          3237
+
+                                                    Response Profile            
+
+                                        Ordered Value  giudizio  Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  4                    1702
+                                                    2  3                    1269
+                                                    3  2                     202
+                                                    4  1                      64
+
+                               Logits modeled use giudizio='1' as the reference category.
+
+                                                Class Level Information             
+
+                                                              Design Variables
+                                   Class      Value                                 
+                                   ---------  --------  --------  --------  --------
+                                   interesse  1                0         0         0
+                                              2                1         0         0
+                                              3                0         1         0
+                                              4                0         0         1
+                                   giudizio   1                0         0         0
+                                              2                1         0         0
+                                              3                0         1         0
+                                              4                0         0         1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC              6193.827                  5134.403
+                                  SC               6212.074                  5207.391
+                                  -2 Log L         6187.827                  5110.403
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio   1077.4240         9      <.0001
+                                   Score              1341.8713         9      <.0001
+                                   Wald                933.6218         9      <.0001
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    interesse         9         933.6218      <.0001
+
+                                        Analysis of Maximum Likelihood Estimates                           
+
+             Parameter            giudizio        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+             ---------  --------  --------  --------  --------  --------------  ---------------  ----------
+             Intercept            4                1   -0.8267          0.3204           6.6557      0.0099
+             Intercept            3                1    0.3629          0.2302           2.4852      0.1149
+             Intercept            2                1   -0.4700          0.2850           2.7186      0.0992
+             interesse  2         4                1    1.8628          0.4752          15.3641      <.0001
+             interesse  2         3                1    2.0675          0.3897          28.1417      <.0001
+             interesse  2         2                1    1.9222          0.4398          19.1020      <.0001
+             interesse  3         4                1    4.2924          0.4661          84.8048      <.0001
+             interesse  3         3                1    3.9838          0.4069          95.8725      <.0001
+             interesse  3         2                1    2.8475          0.4502          40.0064      <.0001
+             interesse  4         4                1    5.5636          0.4321         165.7567      <.0001
+             interesse  4         3                1    3.1511          0.3726          71.5376      <.0001
+             interesse  4         2                1    1.6227          0.4369          13.7929      0.0002
+
+                                                  Odds Ratio Estimates                         
+
+                                                                     95% Wald Confidence Limits
+                         Effect            giudizio  Point Estimate                            
+                         ----------------  --------  --------------  ------------  ------------
+                         interesse 2 vs 1  4                  6.442         2.538        16.350
+                         interesse 2 vs 1  3                  7.905         3.683        16.969
+                         interesse 2 vs 1  2                  6.836         2.887        16.188
+                         interesse 3 vs 1  4                 73.143        29.337       182.360
+                         interesse 3 vs 1  3                 53.721        24.200       119.252
+                         interesse 3 vs 1  2                 17.244         7.136        41.672
+                         interesse 4 vs 1  4                260.762       111.792       608.247
+                         interesse 4 vs 1  3                 23.363        11.256        48.490
+                         interesse 4 vs 1  2                  5.067         2.152        11.929
+
+                                  Odds Ratio Estimates and Wald Confidence Intervals      
+
+                                                                     95% Confidence Limits
+                             Odds Ratio                    Estimate                       
+                             ----------------------------  --------  ----------  ---------
+                             giudizio 4: interesse 2 vs 3     0.088       0.034      0.229
+                             giudizio 3: interesse 2 vs 3     0.147       0.060      0.362
+                             giudizio 2: interesse 2 vs 3     0.396       0.154      1.022
+                             giudizio 4: interesse 2 vs 4     0.025       0.010      0.060
+                             giudizio 3: interesse 2 vs 4     0.338       0.146      0.786
+                             giudizio 2: interesse 2 vs 4     1.349       0.536      3.396
+                             giudizio 4: interesse 2 vs 1     6.442       2.538     16.350
+                             giudizio 3: interesse 2 vs 1     7.905       3.683     16.969
+                             giudizio 2: interesse 2 vs 1     6.836       2.887     16.188
+                             giudizio 4: interesse 3 vs 4     0.280       0.117      0.672
+                             giudizio 3: interesse 3 vs 4     2.299       0.961      5.505
+                             giudizio 2: interesse 3 vs 4     3.404       1.327      8.732
+                             giudizio 4: interesse 3 vs 1    73.143      29.337    182.360
+                             giudizio 3: interesse 3 vs 1    53.721      24.200    119.252
+                             giudizio 2: interesse 3 vs 1    17.244       7.136     41.672
+                             giudizio 4: interesse 4 vs 1   260.762     111.792    608.247
+                             giudizio 3: interesse 4 vs 1    23.363      11.256     48.490
+                             giudizio 2: interesse 4 vs 1     5.067       2.152     11.929
+
+                                                   The Jenner System                06:45 Monday, December 7, 2026     3
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.OPIS       
+                                      Response Variable          giudizio        
+                                      Number of Response Levels  4               
+                                      Frequency Variable         frequenza       
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+                                         Sum of Frequencies Read          3237
+                                         Sum of Frequencies Used          3237
+
+                                                    Response Profile            
+
+                                        Ordered Value  giudizio  Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  4                    1702
+                                                    2  3                    1269
+                                                    3  2                     202
+                                                    4  1                      64
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information             
+
+                                                              Design Variables
+                                   Class      Value                                 
+                                   ---------  --------  --------  --------  --------
+                                   interesse  1                0         0         0
+                                              2                1         0         0
+                                              3                0         1         0
+                                              4                0         0         1
+                                   giudizio   1                0         0         0
+                                              2                1         0         0
+                                              3                0         1         0
+                                              4                0         0         1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                       72.1616         6      <.0001
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC              6193.827                  5183.863
+                                  SC               6212.074                  5220.358
+                                  -2 Log L         6187.827                  5171.863
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio   1015.9632         3      <.0001
+                                   Score               911.6196         3      <.0001
+                                   Wald                887.8733         3      <.0001
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    interesse         3         887.8733      <.0001
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  4                1   -2.9083          0.1921         229.2150      <.0001
+                  Intercept  3                1    0.0173          0.1781           0.0094      0.9227
+                  Intercept  2                1    1.6502          0.1972          70.0461      <.0001
+                  interesse  2                1    1.0431          0.2237          21.7351      <.0001
+                  interesse  3                1    1.9832          0.1938         104.6940      <.0001
+                  interesse  4                1    4.0008          0.1988         404.8442      <.0001
+
+                                                  Odds Ratio Estimates                    
+
+                                                                95% Wald Confidence Limits
+                              Effect            Point Estimate                            
+                              ----------------  --------------  ------------  ------------
+                              interesse 2 vs 1           2.838         1.831         4.400
+                              interesse 3 vs 1           7.266         4.970        10.624
+                              interesse 4 vs 1          54.644        37.007        80.685
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      58.8  Somers' D     0.502
+                             Percent Discordant       8.7  Gamma         0.744
+                             Percent Tied            32.5  Tau-a         0.284
+                             Pairs                2963052  c             0.751
+
+                                   Odds Ratio Estimates and Wald Confidence Intervals
+
+                                                               95% Confidence Limits
+                                   Odds Ratio        Estimate                       
+                                   ----------------  --------  ----------  ---------
+                                   interesse 2 vs 3     0.391       0.290      0.525
+                                   interesse 2 vs 4     0.052       0.038      0.070
+                                   interesse 2 vs 1     2.838       1.831      4.400
+                                   interesse 3 vs 4     0.133       0.113      0.157
+                                   interesse 3 vs 1     7.266       4.970     10.624
+                                   interesse 4 vs 1    54.644      37.007     80.685
+
