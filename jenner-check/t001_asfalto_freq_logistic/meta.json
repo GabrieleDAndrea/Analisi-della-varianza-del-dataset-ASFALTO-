@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_asfalto_freq_logistic",
+  "source_file": "Asfalto.sas",
+  "source_blob_sha": "e513d1ee2fadffdb19b3d66584411015c0dfb6bb",
+  "source_commit": "a0912e0f293f85e054c8b4ed4151d6402f2c9d9a",
+  "notes": "Asfalto.sas unmodified: inline datalines, PROC FREQ chi-square and two PROC LOGISTIC models (glogit, clogit); autoexec caps obs at 100."
+}
